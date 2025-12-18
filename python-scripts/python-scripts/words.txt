@@ -1,0 +1,6 @@
+tiger=boss
+lion=king
+elephant=big
+penguin=white
+snake=hiss
+

@@ -1,0 +1,6 @@
+f=open('words.txt','a')
+f.write("This is a new line\n")
+f.close()
+k=open('words.txt','r')
+print k.read()
+k.close()
